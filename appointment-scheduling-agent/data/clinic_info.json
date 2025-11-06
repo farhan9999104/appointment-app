@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Clinic Details",
+    "q": "Where are you located?",
+    "a": "123 Health St, 2nd Floor, Bengaluru 560001. Parking available onsite."
+  },
+  {
+    "category": "Hours",
+    "q": "What are your hours?",
+    "a": "Mon\u2013Fri 9:00\u201318:00, Sat 9:00\u201313:00, closed Sun."
+  },
+  {
+    "category": "Insurance",
+    "q": "Which insurance do you accept?",
+    "a": "Blue Cross, Aetna, Cigna, UnitedHealthcare, Medicare. Self-pay accepted."
+  },
+  {
+    "category": "Policies",
+    "q": "Cancellation policy?",
+    "a": "Please cancel at least 24 hours in advance to avoid a fee."
+  }
+]
